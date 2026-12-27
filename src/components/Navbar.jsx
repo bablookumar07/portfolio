@@ -188,15 +188,16 @@ function Navbar() {
               </button>
 
               {/* Resume Button - Desktop and Mobile */}
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-brand-purple to-brand-blue px-3 py-3 text-xs font-semibold text-white shadow-glow transition hover:-translate-y-0.5 sm:gap-2 sm:px-4 sm:text-sm"
-              >
-                <Download size={16} />
-                <span>Resume</span>
-              </a>
+              {/* Resume Button - Desktop Only */}
+<a
+  href="/resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hidden items-center gap-2 rounded-xl bg-gradient-to-r from-brand-purple to-brand-blue px-3 py-3 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 sm:flex sm:px-4"
+>
+  <Download size={17} />
+  <span>Resume</span>
+</a>
 
             </div>
           </div>
